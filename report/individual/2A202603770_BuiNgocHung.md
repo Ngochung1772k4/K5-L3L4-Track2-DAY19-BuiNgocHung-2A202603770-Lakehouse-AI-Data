@@ -6,7 +6,7 @@
 - **MSSV:** 2A202603770
 - **Lớp:** K5 · L3/L4 · Track2 (Day 19)
 - **Repo bài nộp:** `https://github.com/Ngochung1772k4/K5-L3L4-Track2-DAY19-BuiNgocHung-2A202603770-Lakehouse-AI-Data`
-- **Commit được nộp:** *(Cập nhật hash commit sau khi `git commit` và `git push`; hiện làm việc trên base commit `928a42e5b4e957af73319e24a3b80dc112491c88`)*
+- **Commit được nộp:** `ad8c057` (`ad8c05747ef7723982b49e6f9164d34a36621872`) — commit chứa code `lab/src/template.py`, toàn bộ log trong `lab/results/` và báo cáo cá nhân (commit tiếp theo chỉ điền hash này vào báo cáo).
 - **Python, hệ điều hành và phiên bản dependency thực tế:**
   - Hệ điều hành: `Windows-11-10.0.26200-SP0`
   - Python: `3.12.13` (môi trường ảo `.venv`)
@@ -33,6 +33,7 @@ Trong Lab 19 (dữ liệu tổng hợp LogiX-VN), tôi hoàn thiện toàn bộ 
 ## 3. Kết quả và bằng chứng
 
 - **Mã nguồn bài làm:** [`lab/src/template.py`](../../lab/src/template.py)
+- **Commit chứa code và log:** `ad8c057`
 - **Kiểm tra FROZEN:** `python lab/tools/check_frozen.py` → `FROZEN OK: 17/17 protected files match.`
 - **Log chạy thực tế:**
   - Smoke run: [`lab/results/smoke-run.txt`](../../lab/results/smoke-run.txt)
@@ -173,7 +174,7 @@ Trong Lab 19 (dữ liệu tổng hợp LogiX-VN), tôi hoàn thiện toàn bộ 
 | Stretch S1 — v2→v3 *(tùy chọn, tách riêng)* | +5 | +5 | Đạt: 2/2 test stretch xanh ([`pytest-stretch.txt`](../../lab/results/pytest-stretch.txt)); `format_version=3`, snapshot 8/7 dòng, `_row_id` và `puffin/dv-*.json`. |
 
 - **Điểm tự ước lượng:** `100/100` điểm chính + `+5/5` bonus stretch *(kết quả chính thức phụ thuộc đánh giá code, kiểm chứng và vấn đáp tại lớp của TA)*.
-- **Mục cần hoàn tất trước khi nộp LMS:** Thực hiện `git commit` toàn bộ bài làm, cập nhật lại mã hash ở mục `Commit được nộp` (Mục 1), `git push` lên repo cá nhân và nộp link lên LMS trước hạn `23:59 GMT+7 ngày 03/12/2026`.
+- **Mục cần hoàn tất trước khi nộp LMS:** Đẩy (`git push`) nhánh `main` lên repo cá nhân và nộp link repo trên LMS trước hạn `23:59 GMT+7 ngày 03/12/2026`.
 
 ### Sử dụng công cụ AI và tự kiểm chứng
 
